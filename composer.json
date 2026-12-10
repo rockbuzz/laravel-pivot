@@ -1,6 +1,6 @@
 {
-    "name": "fico7489/laravel-pivot",
-    "description": "This package introduces new eloquent events for sync(), attach(), detach() or updateExistingPivot() methods on BelongsToMany relation.",
+    "name": "rockbuzz/laravel-pivot",
+    "description": "This package introduces new eloquent events for sync(), attach(), detach() or updateExistingPivot() methods on BelongsToMany relation. Fork maintained by Rockbuzz with support for newer Laravel versions.",
     "keywords": [
         "laravel BelongsToMany events",
         "eloquent extra events",
@@ -8,10 +8,10 @@
         "laravel sync events",
         "eloquent events"
     ],
-    "homepage": "https://github.com/fico7489/laravel-pivot",
+    "homepage": "https://github.com/rockbuzz/laravel-pivot",
     "support": {
-        "issues": "https://github.com/fico7489/laravel-pivot/issues",
-        "source": "https://github.com/fico7489/laravel-pivot"
+        "issues": "https://github.com/rockbuzz/laravel-pivot/issues",
+        "source": "https://github.com/rockbuzz/laravel-pivot"
     },
     "license": "MIT",
     "authors": [
@@ -23,7 +23,10 @@
         }
     ],
     "require": {
-        "illuminate/database": "5.5.*|6.*|7.*|8.*|9.*|10.*|11.*|12.*"
+        "illuminate/database": "5.5.*|6.*|7.*|8.*|9.*|10.*|11.*|12.*|13.*"
+    },
+    "replace": {
+        "fico7489/laravel-pivot": "self.version"
     },
     "require-dev": {
         "orchestra/testbench": "*",
