@@ -1,5 +1,13 @@
 # Laravel Pivot
 
+> **Fork mantido pela Rockbuzz** de [fico7489/laravel-pivot](https://github.com/fico7489/laravel-pivot) (MIT).
+> Mantém o mesmo namespace (`Fico7489\Laravel\Pivot`) e adiciona suporte ao Laravel 13.
+> O pacote declara `replace` de `fico7489/laravel-pivot`, então os dois nunca são instalados juntos.
+>
+> ```
+> composer require rockbuzz/laravel-pivot
+> ```
+
 This package introduces new eloquent events for sync(), attach(), detach() or updateExistingPivot() methods on  BelongsToMany relation.
 
 ## Laravel Problems
@@ -11,6 +19,7 @@ In Laravel events are not dispatched when BelongsToMany relation (pivot table) i
 | Laravel Version | Package Tag | Supported | Development Branch
 |-----------------|-------------|-----------| -----------|
 | >= 5.5.0 | 3.* | yes | master
+| 10.x – 13.x (testado no CI) | 3.1.* (rockbuzz/laravel-pivot) | yes | master
 | < 5.5.0 | - | no | -
 
 * you still can use inactive branches for laravel 5.4.x or older
